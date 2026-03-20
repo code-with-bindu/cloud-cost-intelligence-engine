@@ -4,7 +4,7 @@ A next-generation FinOps REST API built with **FastAPI** and **PostgreSQL** that
 
 > "Not just track cloud costs — PREDICT them, EXPLAIN them, and SUGGEST fixes automatically."
 
-## 🚀 Features
+## Features
 
 - **Daily Cost Tracking** — Track spending per cloud service (EC2, S3, Kubernetes etc)
 - **Automatic Anomaly Detection** — Detects spending spikes with root cause analysis and severity levels (MEDIUM/HIGH/CRITICAL)
@@ -14,7 +14,7 @@ A next-generation FinOps REST API built with **FastAPI** and **PostgreSQL** that
 - **AI Agent** — Ask cloud cost questions in plain English, get instant actionable answers powered by Groq LLM
 - **Company-wide Reports** — Full spending summary across all cloud services
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **FastAPI** — REST API framework
 - **PostgreSQL** — Relational database
